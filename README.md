@@ -1,5 +1,7 @@
 # AI Personal Assistant
 
+**Live Demo:** https://kisha-ai-assistant.streamlit.app/
+
 An AI-powered web application built with **Streamlit** and **Flask** using the **Groq API**, providing two everyday productivity tools:
 
 - **Ask Anything**: Answer general questions using `openai/gpt-oss-120b`.
